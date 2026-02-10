@@ -1,18 +1,20 @@
 :root {
-  --bg: #f4f1ec;
-  --bg-deep: #e8e2d8;
-  --ink: #222018;
-  --muted: #5c564d;
-  --accent: #c4492f;
-  --accent-dark: #932f1b;
-  --accent-soft: rgba(196, 73, 47, 0.12);
-  --card: #fbf8f3;
-  --shadow: 0 18px 40px rgba(46, 36, 24, 0.15);
+  --bg: #eef2ff;
+  --bg-deep: #ddd6fe;
+  --ink: #171a33;
+  --muted: #4b4f7a;
+  --accent: #4f46e5;
+  --accent-dark: #312e81;
+  --accent-soft: rgba(79, 70, 229, 0.14);
+  --card: #f8f7ff;
+  --shadow: 0 18px 40px rgba(34, 33, 84, 0.18);
   --radius: 18px;
   --radius-sm: 12px;
   --radius-lg: 28px;
-  --font-serif: "Noto Serif SC", "Songti SC", "STSong", "Times New Roman", serif;
-  --font-sans: "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --font-serif: "Hiragino Maru Gothic ProN", "Hiragino Maru Gothic Pro", "Noto Sans Rounded", "Nunito",
+    "Arial Rounded MT Bold", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --font-sans: "Hiragino Maru Gothic ProN", "Hiragino Maru Gothic Pro", "Noto Sans Rounded", "Nunito",
+    "Arial Rounded MT Bold", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
 }
 
 * {
@@ -36,7 +38,7 @@ body {
   width: 420px;
   height: 420px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(196, 73, 47, 0.15) 0%, rgba(196, 73, 47, 0.04) 55%, transparent 70%);
+  background: radial-gradient(circle, rgba(79, 70, 229, 0.2) 0%, rgba(139, 92, 246, 0.08) 55%, transparent 70%);
   z-index: 0;
   pointer-events: none;
 }
@@ -109,13 +111,13 @@ body {
   font-weight: 600;
   border: none;
   cursor: pointer;
-  box-shadow: 0 10px 24px rgba(196, 73, 47, 0.25);
+  box-shadow: 0 10px 24px rgba(79, 70, 229, 0.28);
   transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .btn:hover {
   transform: translateY(-2px);
-  box-shadow: 0 12px 30px rgba(196, 73, 47, 0.3);
+  box-shadow: 0 12px 30px rgba(79, 70, 229, 0.34);
 }
 
 .btn.ghost {
@@ -259,7 +261,7 @@ body {
   margin-top: 14px;
   padding: 14px;
   border-radius: var(--radius-sm);
-  background: #fff7f0;
+  background: #eff1ff;
   line-height: 1.7;
 }
 
